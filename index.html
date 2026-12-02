@@ -77,6 +77,20 @@
         .syn-card li::before { content: '▸'; position: absolute; left: 0; color: var(--accent); font-size: 1rem; top: 0; font-weight: bold; }
         .syn-card:hover li::before { color: var(--accent-bright) !important; }
 
+        /* PROJETS CLÉS */
+        .projects-section { background: var(--off-white); }
+        .projects-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 28px; }
+        .project-card {
+            background: var(--white); border: 1px solid var(--light-gray); border-top: 4px solid var(--accent);
+            padding: 34px; border-radius: 4px; transition: transform 0.3s ease, box-shadow 0.3s ease;
+            display: flex; flex-direction: column; justify-content: space-between;
+        }
+        .project-card:hover { transform: translateY(-5px); box-shadow: 0 12px 28px rgba(11, 25, 44, 0.08); }
+        .project-tag { font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; color: var(--accent); margin-bottom: 10px; }
+        .project-card h3 { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 1.3rem; font-weight: 700; color: var(--navy); margin-bottom: 14px; }
+        .project-card p { font-size: 0.94rem; color: var(--gray); line-height: 1.65; margin-bottom: 18px; }
+        .project-stack { font-size: 0.8rem; font-weight: 600; color: var(--navy); background: var(--off-white); padding: 10px 14px; border-radius: 4px; border-left: 3px solid var(--accent-bright); }
+
         /* MISSIONS EDITORIAL */
         .editorial-grid { display: grid; grid-template-columns: 1fr 1.15fr; gap: 70px; align-items: center; }
         .ed-text h3 { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 1.55rem; font-weight: 700; margin-top: 28px; margin-bottom: 8px; color: var(--navy); }
@@ -148,6 +162,7 @@
         <a href="#" class="nav-logo">SAMIA SAID HASSANI <span>×</span> THALES</a>
         <div class="nav-links">
             <a href="#synergie">Adéquation</a>
+            <a href="#projets">Projets</a>
             <a href="#missions">Parcours</a>
             <a href="#engagements">Recommandations</a>
             <a href="#contact">Contact</a>
@@ -188,6 +203,51 @@
                     <li><strong>Pilotage Opérationnel & Direction :</strong> Concevoir des indicateurs clairs et évolutifs (Power BI / Qlik) adaptés au suivi contractuel et aux opérations quotidiennes.</li>
                     <li><strong>Amélioration Continue :</strong> Collaborer avec les équipes IT sur l'évolution des flux et proposer des corrections automatisées pour gagner en réactivité.</li>
                 </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="projets" class="projects-section reveal">
+        <div class="section-header">
+            <h2>Projets Clés</h2>
+            <p>Réalisations techniques orientées fiabilité des données, BI et automatisation</p>
+        </div>
+
+        <div class="projects-grid">
+            <div class="project-card">
+                <div>
+                    <div class="project-tag">Qualité &amp; Fiabilisation</div>
+                    <h3>Contrôle d'Anomalies &amp; Référentiels</h3>
+                    <p>Identification des écarts critiques et anomalies sur les données opérationnelles, mise en place de contrôles de cohérence et accompagnement des équipes métier pour corriger les sources à la racine.</p>
+                </div>
+                <div class="project-stack">SQL · Contrôles qualité · Gouvernance métier</div>
+            </div>
+
+            <div class="project-card">
+                <div>
+                    <div class="project-tag">Automatisation de Flux</div>
+                    <h3>Pipeline End-to-End (140 k€/mois)</h3>
+                    <p>Conception et déploiement d'un outil automatisant la vérification et la fiabilisation d'un processus complexe, réduisant les tâches manuelles et les écarts financiers dès la mise en production.</p>
+                </div>
+                <div class="project-stack">Python · PostgreSQL · Streamlit</div>
+            </div>
+
+            <div class="project-card">
+                <div>
+                    <div class="project-tag">Business Intelligence</div>
+                    <h3>Tableaux de Bord Opérationnels &amp; Direction</h3>
+                    <p>Traduction des besoins terrain et des enjeux de pilotage en indicateurs clés lisibles, avec restitution visuelle et prise en main accompagnée auprès des utilisateurs non spécialistes.</p>
+                </div>
+                <div class="project-stack">Power BI · Modélisation · Pilotage KPI</div>
+            </div>
+
+            <div class="project-card">
+                <div>
+                    <div class="project-tag">Modélisation &amp; Prévision</div>
+                    <h3>Anticipation des Écarts &amp; Classification</h3>
+                    <p>Développement de modèles d'apprentissage supervisé et d'analyses statistiques pour repérer les comportements atypiques, anticiper les ruptures/invendus et orienter les plans d'action.</p>
+                </div>
+                <div class="project-stack">LightGBM · RandomForest · Statistiques</div>
             </div>
         </div>
     </section>
@@ -249,7 +309,7 @@
             <p style="color: var(--gray); margin-bottom: 25px;">Consultez mon CV actualisé ainsi que mes lettres de recommandation.</p>
             
             <div style="display: flex; gap: 15px; justify-content: center; flex-wrap: wrap;">
-                <a href="CV_Samia_DS-DA.pdf" target="_blank" class="btn-download">Mon CV (PDF)</a>
+                <a href="CV_Samia_Data_Analyst.pdf" target="_blank" class="btn-download">Mon CV (PDF)</a>
                 <a href="Lettre Reco SSH.pdf" target="_blank" class="btn-download btn-outline">Lettre Galeries Lafayette</a>
                 <a href="Lettre de recommandation Samia.pdf" target="_blank" class="btn-download btn-outline">Lettre Orange</a>
             </div>
